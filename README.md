@@ -34,8 +34,9 @@
 
 ---
 
-## 📄 Publication
-**Audio Clustering using Unsupervised Learning** — Peer-reviewed, IGI Global
+## 📄 Publications
+- **[Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting](https://arxiv.org/abs/2612.27750)** — Preprint, arXiv:2612.27750 (cs.RO), 2026
+- **Audio Clustering using Unsupervised Learning** — Peer-reviewed, IGI Global
 
 ---
 
